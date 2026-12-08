@@ -1,3 +1,12 @@
+## [2.2.6](https://github.com/forcedotcom/eslint-config-salesforce/compare/2.2.5...2.2.6) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 7.0.3 to 7.1.2 ([7e02a2b](https://github.com/forcedotcom/eslint-config-salesforce/commit/7e02a2bf2cc8c989acffbc826257714175058c11))
+
+
+
 ## [2.2.5](https://github.com/forcedotcom/eslint-config-salesforce/compare/2.2.4...2.2.5) (2026-10-23)
 
 
